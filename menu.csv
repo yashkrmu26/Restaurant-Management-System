@@ -1,0 +1,11 @@
+ItemID,ItemName,Price,Available,Category,OrdersLastMonth
+1,Chicken Naan,200,yes,main,24
+2,Chicken Kabab,150,no,main,25
+3,Paneer and butter roti,180,yes,main,30
+4,Veg Platter,150,yes,starter,20
+5,Ice Cream,100,yes,dessert,40
+6,Sweet Lassi,80,no,dessert,33
+7,Gulab Jamoon,120,yes,dessert,28
+8,chicken Biryani,220,yes,main,19
+9,Veg Pulav,120,yes,starter,22
+10,burger,50,yes,starter,50
